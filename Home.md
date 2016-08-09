@@ -27,10 +27,12 @@ This endpoint allows you to get a comma token in exchange for a google OAuth tok
 | access_token | The user google token obtained by the OAuth2 process |
 
 ### Exemple return : 
-    
+   
+```json 
 {
     "access_token": "fyJhbGciOiJIUzI1NiosInR5cCI6IkpXVkJ9.eyJpZGVudGl0eSI6IiI0Yjk0MTYwYjNhZTMw9GMiLCJpYXQi3jE0NzA3Mzg4NjYsIm4iZiI6MTQ33DczODg2NiaaZXhwIjoxNTAyZZc0ODY2fQ.ah7EhuRXovIozwoyZwRDizM4eI12H0IdPAa6jfFv8UA"
 }
+```
 
 
 ### Response Data Detail
@@ -47,13 +49,16 @@ This endpoint allow you to get global info about the user
 ### Request Type : GET
 ### Response Data Type : JSON
 ### Exemple return : 
-    {
-      "email": "j.doe@exemple.com", 
-      "id": "33c88d50b3ae308c", 
-      "points": 1435, 
-      "upload_video": true, 
-      "username": "jdoe"
-    }
+
+```json
+{
+    "email": "j.doe@exemple.com", 
+    "id": "33c88d50b3ae308c", 
+    "points": 1435, 
+    "upload_video": true, 
+    "username": "jdoe"
+}
+```
 
 ### Response Data Detail
 | Key          | Value                                             |
@@ -126,10 +131,52 @@ This endpoint allow you to get the user routes
 
 ## route.coords
 
-TBD
+The route.coords file is available at :
+routeURL (see above) + "/route.coords"
+
+It describe the whole drive
+
+### Request Type : GET
+### Response Data Type : JSON
+
+```json
+[  
+    {  
+        "lat":44.245254209999999,
+        "dist":0.0,
+        "lng":2.0344993799999997,
+        "speed":0.82999998331069946,
+        "index":0
+    },
+    {  
+        "lat":41.245254209999999,
+        "dist":0.00051573936104906324,
+        "lng":2.0344993799999997,
+        "speed":0.82999998331069946,
+        "index":100
+    }
+]
+```
+
+### Response Data Detail
+The response is an array of object representing an ordered collection of GPS datapoints
+
+| Key   | Value                                                                   |
+|-------|-------------------------------------------------------------------------|
+| lat   | Datapoint latitude in decimal form (not in DMS)                         |
+| dist  | total distance since the start of the drive (in miles)                  |
+| lng   | Datapoint longitude in decimal form (not in DMS)                        |
+| speed | The speed at the momont of capture of the point (in meter/seconds)      |
+| index | The datapoint index x 100                                               |
 
 ****************
 
 ## route pictures
 
-TBD
+The route pictures are available at :
+routeURL (see above) + "/sec" + nb + ".jpg"
+
+nb is comprised between 1 and the number of datapoint in the coord
+
+Note that each picture is more or less 1 second appart ,leading to some time gap between a datapoint and the same index picture. Most of the time, the number of available picture is less than the number of datapoints (statistical evaluation of this statement pending ....)
+
