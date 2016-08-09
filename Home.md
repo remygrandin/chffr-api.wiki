@@ -87,28 +87,43 @@ This endpoint allow you to get the user routes
 {
     "routes": {
         "2016-07-25--09-53-03": {
+            "end_geocode": "Honkong", 
+            "end_lat": 12.2452, 
+            "end_lng": 2.03479, 
+            "end_time": "2016-07-25T10:00:56", 
             "len": 3263.0, 
             "maxcamera": 7, 
             "maxlog": 7, 
             "movie": true, 
             "piececount": 7, 
             "proccamera": 7, 
-            "proclog": 7, 
+            "proclog": 7,
+            "start_geocode": "Timbuktu", 
+            "start_lat": 20.2362, 
+            "start_lng": 11.06547, 
+            "start_time": "2016-07-25T09:53:03", 
             "url": "https://s3-us-west-2.amazonaws.com/chffrprivate/comma-25b94166c3ae208c/ffa12232fedaa9eb8e512b51d7461f3e_2016-07-25--09-53-03"
         }, 
         "2016-07-25--10-08-07": {
+            "end_geocode": "Waga Waga", 
+            "end_lat": 5.2452, 
+            "end_lng": 22.03479, 
+            "end_time": "2016-07-25T12:00:56", 
             "len": 3597.19, 
             "maxcamera": 6, 
             "maxlog": 6, 
             "movie": true, 
             "piececount": 6, 
             "proccamera": 6, 
-            "proclog": 6, 
+            "proclog": 6,
+            "start_geocode": "Honolulu", 
+            "start_lat": 2.2362, 
+            "start_lng": 20.06547, 
+            "start_time": "2016-07-25T10:08:07", 
             "url": "https://s3-us-west-2.amazonaws.com/chffrprivate/comma-25b94166c3ae208c/0bb18eb5e944350a4f52ce3fd4958669_2016-07-25--10-08-07"
         }
     }, 
-    "total": 542
-}
+    "total": 13}
 ```
 
 ### Response Data Detail
@@ -121,16 +136,24 @@ This endpoint allow you to get the user routes
 
 #### Route detail
 
-| Key      | Value                                                                   |
-|----------|-------------------------------------------------------------------------|
-| len      | The route length (in meter) |
-| maxcamera | ????? |
-| maxlog | ????? |
-| movie | ????? |
-| piececount | ????? |
-| proccamera| ????? |
-| proclog| ????? |
-| url | The base url to get all other route related files (coordinate files and pictures) |
+| Key           | Value                                                                             |
+|---------------|-----------------------------------------------------------------------------------|
+| end_geocode   | A guess at the town name for the last GPS point of the route                      |
+| end_lat       | The latitude of the last GPS point of the route in decimal form (not in DMS)      |
+| end_lng       | The longiture of the last GPS point of the route in decimal form (not in DMS)     |
+| end_time      | The timecode of the last GPS point of the route                                   |
+| len           | The route length (in meter)                                                       |
+| maxcamera     | ?????                                                                             |
+| maxlog        | ?????                                                                             |
+| movie         | ?????                                                                             |
+| piececount    | ?????                                                                             |
+| proccamera    | ?????                                                                             |
+| proclog       | ?????                                                                             |
+| start_geocode | A guess at the town name for the first GPS point of the route                     |
+| start_lat     | The latitude of the first GPS point of the route in decimal form (not in DMS)     |
+| start_lng     | The longiture of the first GPS point of the route in decimal form (not in DMS)    |
+| start_time    | The timecode of the first GPS point of the route                                  |
+| url           | The base url to get all other route related files (coordinate files and pictures) |
 
 ****************
 
