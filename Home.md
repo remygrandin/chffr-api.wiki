@@ -11,6 +11,7 @@ Available API Endpoints :
 
 - [/v1/auth/](#httpsapicommaaiv1auth)
 - [/v1/me/](#httpsapicommaaiv1me)
+- [/v1/me/routes](#httpsapicommaaiv1meroutes)
 
 ****************
 
@@ -63,3 +64,72 @@ This endpoint allow you to get global info about the user
 | upload_video | ?????                                             |
 | username     | The authorized user username                      |
 
+
+****************
+
+## https://api.comma.ai/v1/me/routes/
+This endpoint allow you to get the user routes
+
+### Request Type : GET
+### Response Data Type : JSON
+### Exemple return : 
+```json
+{
+    "routes": {
+        "2016-07-25--09-53-03": {
+            "len": 3263.0, 
+            "maxcamera": 7, 
+            "maxlog": 7, 
+            "movie": true, 
+            "piececount": 7, 
+            "proccamera": 7, 
+            "proclog": 7, 
+            "url": "https://s3-us-west-2.amazonaws.com/chffrprivate/comma-25b94166c3ae208c/ffa12232fedaa9eb8e512b51d7461f3e_2016-07-25--09-53-03"
+        }, 
+        "2016-07-25--10-08-07": {
+            "len": 3597.19, 
+            "maxcamera": 6, 
+            "maxlog": 6, 
+            "movie": true, 
+            "piececount": 6, 
+            "proccamera": 6, 
+            "proclog": 6, 
+            "url": "https://s3-us-west-2.amazonaws.com/chffrprivate/comma-25b94166c3ae208c/0bb18eb5e944350a4f52ce3fd4958669_2016-07-25--10-08-07"
+        }
+    }, 
+    "total": 542
+}
+```
+
+### Response Data Detail
+
+| Key    | Value                                                                   |
+|--------|-------------------------------------------------------------------------|
+| routes | An array like object, indexed by date in the form of "YYYY-MM-DD--HH-mm-ss" with all the user routes (see below for structure) |
+| total  | Total number of pieces (?????)                                         |
+
+
+#### Route detail
+
+| Key      | Value                                                                   |
+|----------|-------------------------------------------------------------------------|
+| len      | The route length (in meter) |
+| maxcamera | ????? |
+| maxlog | ????? |
+| movie | ????? |
+| piececount | ????? |
+| proccamera| ????? |
+| proclog| ????? |
+| url | The base url to get all other route related files (coordinate files and pictures) |
+
+****************
+
+## route.coords
+
+TBD
+
+****************
+
+## route pictures
+
+TBD
