@@ -13,6 +13,10 @@ Available API Endpoints :
 - [/v1/me/](#httpsapicommaaiv1me)
 - [/v1/me/routes](#httpsapicommaaiv1meroutes)
 
+
+- [route.coords](#routecoords)
+- [Route Pictures](#routepictures)
+
 ****************
 
 ## https://api.comma.ai/v1/auth/
@@ -171,7 +175,7 @@ The response is an array of object representing an ordered collection of GPS dat
 
 ****************
 
-## route pictures
+## Route Pictures
 
 The route pictures are available at :
 routeURL (see above) + "/sec" + nb + ".jpg"
