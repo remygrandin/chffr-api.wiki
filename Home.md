@@ -13,9 +13,10 @@ Available API Endpoints :
 - [/v1/me/](#httpsapicommaaiv1me)
 - [/v1/me/routes](#httpsapicommaaiv1meroutes)
 
+Other related files
 
-- [route.coords](#routecoords)
-- [Route Pictures](#routepictures)
+* [route.coords](#routecoords)
+* [Route Pictures](#routepictures)
 
 ****************
 
