@@ -2,7 +2,7 @@ Welcome to the chffr-api wiki!
 
 All the below enpoints (exception the auth one) should be requested with a authorisation header
 
-| Name           | Content Cell          |
+| Name           | Content               |
 |----------------|-----------------------|
 | Authorization  | "JWT " + comma token  |
 
