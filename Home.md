@@ -31,7 +31,7 @@ This endpoint allows you to get a comma token in exchange for a google OAuth tok
 |--------------|------------------------------------------------------|
 | access_token | The user google token obtained by the OAuth2 process |
 
-### Exemple return : 
+### Example return : 
    
 ```json 
 {
